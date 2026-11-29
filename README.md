@@ -1,7 +1,7 @@
 
-_**Calculator Application**_
+_** Aplikasi Kalulator **_
 
-Simple Android Calculator compatible upto API 16,capable of doing basic math operations
+
 
 <table>
   <tr>
